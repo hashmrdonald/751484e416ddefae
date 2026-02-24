@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] The Unaware Atelier Master S01E08 1080p HEVC 10bit WEB-DL Multi Audio ESub
+
+Language: eng
+Title: English [Full]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/c7fabb436a12163d24242a2bc8a1d9d2.ass
+Filename: c499f278d62def39_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English [Forced]
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/32311501f6c10e460b8d1a66639e6d89.ass
+Filename: 6ec72c1925a59d77_eng_1.ass
+
+--------------------------------------------------------------------------------
+

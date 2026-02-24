@@ -1,0 +1,383 @@
+[Script Info]
+Title: English (US)
+Original Script: YTV  [http://www.crunchyroll.com/user/YTV]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: DefaultItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: FlashbackItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show Title,Verdana,12,&H00FFFFFF,&H000000FF,&H0000003F,&H00000000,-1,0,0,0,100,100,0,0,3,1,0,7,0030,0030,0010,0
+Style: Show Title-small,Verdana,12,&H00FFFFFF,&H000000FF,&H0000003F,&H00000000,-1,0,0,0,100,100,0,0,3,1,0,2,0010,0010,0020,0
+Style: Ep Title-box,Trebuchet MS,15,&H003461A0,&H000000FF,&H003461A0,&H88031837,0,0,0,0,100,100,0,0,3,4,1,7,0030,0030,0010,0
+Style: Ep Title,Trebuchet MS,15,&H00FFFFFF,&H000000FF,&H89000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,7,0030,0030,0010,0
+Style: scrolls,Verdana,17,&H00737C85,&H000000FF,&H00F7FAFF,&H00737C85,0,0,0,0,100,100,0,0,3,2,1,8,0030,0030,0010,0
+Style: black on white,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0010,0
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.21,0:00:03.43,Default,OldMan,0000,0000,0000,,I'm so glad you've come, {These first few lines same as ep 7's end}
+Dialogue: 0,0:00:03.43,0:00:06.90,Default,OldMan,0000,0000,0000,,traveling hero and his retainer!
+Dialogue: 0,0:00:08.62,0:00:12.56,Default,OldMan,0000,0000,0000,,You need to defeat the Demon \NKing and save the world!
+Dialogue: 0,0:00:13.09,0:00:14.67,Default,Kurt,0000,0000,0000,,Yes! I'll do my best!
+Dialogue: 0,0:00:14.67,0:00:16.56,Default,Akuri,0000,0000,0000,,I'll do my best too!
+Dialogue: 0,0:00:17.04,0:00:18.43,Default,Yulishia,0000,0000,0000,,H-Hold on, wait!
+Dialogue: 0,0:00:18.43,0:00:19.04,Default,Yulishia,0000,0000,0000,,Don't do your best with that!
+Dialogue: 0,0:00:19.42,0:00:21.89,Default,Yulishia,0000,0000,0000,,This wasn't what the job was about!
+Dialogue: 0,0:00:21.89,0:00:22.56,Default,Yulishia,0000,0000,0000,,Huh?
+Dialogue: 0,0:00:22.56,0:00:23.43,Default,Yulishia,0000,0000,0000,,Huh?!
+Dialogue: 0,0:00:23.80,0:00:26.51,Default,Woman,0000,0000,0000,,Oh my, I'm so sorry.
+Dialogue: 0,0:00:26.51,0:00:29.06,Default,Woman,0000,0000,0000,,It looks like my father \Nsaid some strange things.
+Dialogue: 0,0:00:29.06,0:00:33.72,Default,Woman,0000,0000,0000,,He always wanted to be one of those \Nprophets who say ominous things.
+Dialogue: 0,0:00:33.72,0:00:35.49,Default,Woman,0000,0000,0000,,He's been getting a little senile lately,
+Dialogue: 0,0:00:35.49,0:00:37.72,Default,Woman,0000,0000,0000,,so now he's always saying such things.
+Dialogue: 0,0:00:38.02,0:00:39.14,Default,Yulishia,0000,0000,0000,,And you are?
+Dialogue: 0,0:00:39.14,0:00:41.10,Default,Woman,0000,0000,0000,,I'm the client.
+Dialogue: 0,0:00:41.10,0:00:43.10,Default,Woman,0000,0000,0000,,This is my father-in-law.
+Dialogue: 0,0:00:43.10,0:00:45.64,Default,Woman,0000,0000,0000,,You're from the atelier, right?
+Dialogue: 0,0:00:45.64,0:00:47.50,Default,Woman,0000,0000,0000,,Thank you for coming out today.
+Dialogue: 0,0:00:47.81,0:00:48.21,Default,Kurt,0000,0000,0000,,Yes!
+Dialogue: 0,0:00:48.21,0:00:48.87,Default,Yulishia,0000,0000,0000,,Sure.
+Dialogue: 0,0:00:49.86,0:00:51.50,Default,Woman,0000,0000,0000,,Setting that aside,
+Dialogue: 0,0:00:52.86,0:00:56.28,Default,Woman,0000,0000,0000,,I wasn't expecting a newlywed \Ncouple to come out here.
+Dialogue: 0,0:00:56.28,0:00:57.57,Default,Both,0000,0000,0000,,Huh?!
+Dialogue: 0,0:00:57.57,0:00:59.57,Default,Woman,0000,0000,0000,,What a cute child you have.
+Dialogue: 0,0:00:59.57,0:01:02.26,Default,Akura,0000,0000,0000,,This is Papa and Yuli-mama!
+Dialogue: 0,0:01:02.26,0:01:03.81,Default,Kurt,0000,0000,0000,,A-Akuri!
+Dialogue: 0,0:01:03.81,0:01:07.29,DefaultItalics,Kurt,0000,0000,0000,,S-She thinks we're newlyweds...
+Dialogue: 0,0:01:08.13,0:01:12.11,DefaultItalics,Kurt,0000,0000,0000,,I wonder if Yulishia is mad about that?
+Dialogue: 0,0:01:12.11,0:01:14.37,DefaultItalics,Kurt,0000,0000,0000,,This is awful!
+Dialogue: 0,0:01:14.37,0:01:17.98,DefaultItalics,Kurt,0000,0000,0000,,Of course she would be mad over someone \Nmistaking me as her husband.
+Dialogue: 0,0:01:17.98,0:01:21.54,DefaultItalics,Kurt,0000,0000,0000,,It's probably quite rude to be calling \Nsomeone as young and beautiful
+Dialogue: 0,0:01:21.54,0:01:24.03,DefaultItalics,Kurt,0000,0000,0000,,as Yulishia "Mama" as well.
+Dialogue: 0,0:01:24.81,0:01:27.52,DefaultItalics,Kurt,0000,0000,0000,,I'll just have to make it \Nup to her through our work!
+Dialogue: 0,0:01:27.98,0:01:30.93,Default,Kurt,0000,0000,0000,,So, umm, what was the job you had for us?
+Dialogue: 0,0:01:31.85,0:01:33.15,Default,Woman,0000,0000,0000,,To be honest,
+Dialogue: 0,0:01:33.56,0:01:36.67,Default,Woman,0000,0000,0000,,the pigs on our farm
+Dialogue: 0,0:01:36.67,0:01:39.76,Default,Woman,0000,0000,0000,,haven't been eating their feed lately.
+Dialogue: 0,0:01:40.23,0:01:41.87,Default,Kurt,0000,0000,0000,,They haven't?
+Dialogue: 0,0:01:43.64,0:01:45.10,Default,Kurt,0000,0000,0000,,I see.
+Dialogue: 0,0:01:45.90,0:01:47.87,Default,Kurt,0000,0000,0000,,It's been fairly hot recently,
+Dialogue: 0,0:01:47.87,0:01:49.91,Default,Kurt,0000,0000,0000,,so they might have some heat exhaustion.
+Dialogue: 0,0:01:49.91,0:01:52.80,Default,Kurt,0000,0000,0000,,I'll prepare some feed that \Nrelieves heat exhaustion.
+Dialogue: 0,0:01:53.10,0:01:55.93,Default,Woman,0000,0000,0000,,My, you can create feed for that?
+Dialogue: 0,0:01:55.93,0:01:57.76,Default,Woman,0000,0000,0000,,That's an atelier for you.
+Dialogue: 0,0:01:58.18,0:02:01.97,Default,Woman,0000,0000,0000,,Well, it's time for me to \Ntake father on his walk,
+Dialogue: 0,0:02:01.97,0:02:03.84,Default,Woman,0000,0000,0000,,so could I ask you to handle that?
+Dialogue: 0,0:02:03.84,0:02:05.99,Default,Kurt,0000,0000,0000,,Yes! Leave it to me!
+Dialogue: 0,0:02:05.99,0:02:07.49,Default,Woman,0000,0000,0000,,I'll be back later then.
+Dialogue: 0,0:02:07.49,0:02:08.73,Default,Kurt,0000,0000,0000,,Take care.
+Dialogue: 0,0:02:16.94,0:02:18.44,DefaultItalics,Kurt,0000,0000,0000,,Yulishia?
+Dialogue: 0,0:02:19.43,0:02:22.37,DefaultItalics,Kurt,0000,0000,0000,,Huh? Is she still mad?
+Dialogue: 0,0:02:25.66,0:02:27.26,Default,Yulishia,0000,0000,0000,,Newlyweds...
+Dialogue: 0,0:02:27.60,0:02:30.18,Default,Yulishia,0000,0000,0000,,Kurt and I are newlyweds...
+Dialogue: 0,0:02:30.54,0:02:32.17,Default,Yulishia,0000,0000,0000,,Newlyweds...
+Dialogue: 0,0:02:32.17,0:02:33.00,Default,Yulishia,0000,0000,0000,,Kurt and I are newlyweds...
+Dialogue: 0,0:02:33.34,0:02:34.65,DefaultItalics,Kurt,0000,0000,0000,,Oh no!
+Dialogue: 0,0:02:34.65,0:02:38.66,DefaultItalics,Kurt,0000,0000,0000,,Yulishia's so shocked by the \Nmisunderstanding that she isn't moving!
+Dialogue: 0,0:02:53.23,0:02:54.80,Default,Yulishia,0000,0000,0000,,I see.
+Dialogue: 0,0:02:54.80,0:02:57.28,Default,Yulishia,0000,0000,0000,,So we look like newlyweds?
+Dialogue: 0,0:02:57.73,0:02:59.76,Default,Yulishia,0000,0000,0000,,I'm seen as Kurt's wife...
+Dialogue: 0,0:03:00.27,0:03:04.37,Default,Yulishia,0000,0000,0000,,Regardless of the height \Ndifference and age gap,
+Dialogue: 0,0:03:04.37,0:03:06.53,Default,Yulishia,0000,0000,0000,,it wouldn't be that unusual \Nfor us to have a child.
+Dialogue: 0,0:03:06.53,0:03:08.25,Default,Yulishia,0000,0000,0000,,Oh, what am I saying?!
+Dialogue: 0,0:03:08.62,0:03:11.51,Default,Yulishia,0000,0000,0000,,I've been indulging in fantasies too \Nmuch ever since Akuri showed up.
+Dialogue: 0,0:03:11.51,0:03:16.34,Default,Yulishia,0000,0000,0000,,I'm not being influenced too much by Lise, am I?
+Dialogue: 0,0:03:16.97,0:03:21.29,Default,Yulishia,0000,0000,0000,,I-It's not like I'm harboring any \Nnaughty feelings toward Kurt!
+Dialogue: 0,0:03:22.30,0:03:24.28,Default,Yulishia,0000,0000,0000,,Kurt's just the man I need to protect.
+Dialogue: 0,0:03:24.28,0:03:25.14,Default,Kurt,0000,0000,0000,,So cute!
+Dialogue: 0,0:03:25.14,0:03:26.16,Default,Yulishia,0000,0000,0000,,It's my job...
+Dialogue: 0,0:03:29.30,0:03:32.94,Default,Yulishia,0000,0000,0000,,So why does my chest ache so much?
+Dialogue: 0,0:03:42.74,0:03:44.45,Default,Yulishia,0000,0000,0000,,Kurt! Akuri!
+Dialogue: 0,0:03:45.27,0:03:46.26,Default,Yulishia,0000,0000,0000,,Look out!
+Dialogue: 0,0:03:48.52,0:03:50.04,Default,Kurt,0000,0000,0000,,Yulishia, stop!
+Dialogue: 0,0:03:50.34,0:03:51.23,Default,Yulishia,0000,0000,0000,,Kurt?!
+Dialogue: 0,0:03:51.23,0:03:52.79,Default,Kurt,0000,0000,0000,,Please sheathe your sword!
+Dialogue: 0,0:03:58.50,0:04:00.52,Default,Yulishia,0000,0000,0000,,Akuri!
+Dialogue: 0,0:04:04.44,0:04:05.15,Default,Yulishia,0000,0000,0000,,Huh?!
+Dialogue: 0,0:04:05.87,0:04:07.32,Default,Kurt,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:04:07.32,0:04:10.41,Default,Kurt,0000,0000,0000,,You're from the city, so you wouldn't know.
+Dialogue: 0,0:04:10.91,0:04:11.87,Default,Kurt,0000,0000,0000,,In rural areas,
+Dialogue: 0,0:04:11.87,0:04:15.97,Default,Kurt,0000,0000,0000,,it's pretty common for dragons \Nto show up and ask for a share
+Dialogue: 0,0:04:15.97,0:04:17.77,Default,Kurt,0000,0000,0000,,when you're making feed for livestock.
+Dialogue: 0,0:04:18.02,0:04:19.19,Default,Yulishia,0000,0000,0000,,No, it's not!
+Dialogue: 0,0:04:24.33,0:04:32.01,Show Title,TITLE,0000,0000,0000,,{\fad(1000,1)\move(111,242,103,242,1,1128)}The Unaware
+Dialogue: 0,0:04:24.33,0:04:32.01,Show Title,TITLE,0000,0000,0000,,{\fad(1000,1)\move(98,262,90,262,1,1128)}ATELIER MEISTER
+Dialogue: 0,0:04:24.33,0:04:32.01,Show Title-small,TITLE,0000,0000,0000,,{\fad(1000,1)\move(320,333,320,340,1,1128)}~A Common Tale About the Former {\c&H02FDFA&}Head of Chores{\c&HF7FAFF&} for a Party of Heroes\NThat Turned Out to be {\c&H02FDFA&}SSS-Rank {\c&HF7FAFF&}in Everything Except Combat Skills~
+Dialogue: 0,0:05:50.29,0:05:55.27,Ep Title-box,TITLE,0000,0000,0000,,{\fad(500,500)\bord0\p1\pos(80,271)}m 0 0 l 97 0 97 22 0 22
+Dialogue: 0,0:05:50.30,0:05:55.27,Ep Title,TITLE,0000,0000,0000,,{\an8\fad(500,500)\pos(129,274)}Akuri's Fwoosh
+Dialogue: 0,0:05:51.83,0:05:55.65,DefaultTop,Akuri,0000,0000,0000,,Papa, Yuli-mama, is it a big doggy?
+Dialogue: 0,0:05:55.65,0:05:58.07,DefaultTop,Kurt,0000,0000,0000,,Akuri, this isn't a dog.
+Dialogue: 0,0:05:58.07,0:05:59.53,DefaultTop,Kurt,0000,0000,0000,,It's a child dragon.
+Dialogue: 0,0:05:59.53,0:06:00.96,Default,Akuri,0000,0000,0000,,Dwagon?
+Dialogue: 0,0:06:05.67,0:06:06.82,DefaultItalics,Yulishia,0000,0000,0000,,I smell blood.
+Dialogue: 0,0:06:22.16,0:06:23.07,DefaultItalics,Yulishia,0000,0000,0000,,Phantom?!
+Dialogue: 0,0:06:25.48,0:06:27.53,DefaultItalics,Yulishia,0000,0000,0000,,It's the phantom member guarding Kurt!
+Dialogue: 0,0:06:27.53,0:06:29.11,DefaultItalics,Yulishia,0000,0000,0000,,Who on earth?!
+Dialogue: 0,0:06:44.04,0:06:46.27,Default,Kurt,0000,0000,0000,,Yulishia?! What's wrong?!
+Dialogue: 0,0:06:46.27,0:06:47.11,Default,Yulishia,0000,0000,0000,,Stay back!
+Dialogue: 0,0:06:47.11,0:06:49.20,Default,Yulishia,0000,0000,0000,,Take Akuri with you and get away from here!
+Dialogue: 0,0:06:49.73,0:06:50.46,Default,Kurt,0000,0000,0000,,Huh?!
+Dialogue: 0,0:07:03.98,0:07:04.94,Default,Yulishia,0000,0000,0000,,Kurt!
+Dialogue: 0,0:07:05.50,0:07:07.40,Default,Solflare,0000,0000,0000,,Hand over the child.
+Dialogue: 0,0:07:07.79,0:07:08.58,Default,Yulishia,0000,0000,0000,,The child?
+Dialogue: 0,0:07:08.58,0:07:09.98,Default,Kurt,0000,0000,0000,,Y-You're...
+Dialogue: 0,0:07:09.98,0:07:11.36,Default,Yulishia,0000,0000,0000,,You know her?!
+Dialogue: 0,0:07:11.36,0:07:13.88,Default,Kurt,0000,0000,0000,,You're a dragon hunter, aren't you?!
+Dialogue: 0,0:07:14.93,0:07:16.22,DefaultItalics,Yulishia,0000,0000,0000,,No, she's not.
+Dialogue: 0,0:07:16.22,0:07:17.40,DefaultItalics,Yulishia,0000,0000,0000,,What I'm sensing
+Dialogue: 0,0:07:17.40,0:07:18.94,DefaultItalics,Yulishia,0000,0000,0000,,is much more concerning.
+Dialogue: 0,0:07:19.79,0:07:21.02,Default,Yulishia,0000,0000,0000,,Kurt!
+Dialogue: 0,0:07:21.02,0:07:21.87,Default,Yulishia,0000,0000,0000,,Just go!
+Dialogue: 0,0:07:22.11,0:07:23.41,Default,Kurt,0000,0000,0000,,Huh? But...
+Dialogue: 0,0:07:28.38,0:07:32.38,DefaultItalics,Yulishia,0000,0000,0000,,He tamed a dragon when it's said \Nthey're never friendly toward people?
+Dialogue: 0,0:07:32.38,0:07:35.47,DefaultItalics,Yulishia,0000,0000,0000,,No wonder he's SSS-Rank \Nin all but combat skills.
+Dialogue: 0,0:07:39.09,0:07:40.52,DefaultItalics,Yulishia,0000,0000,0000,,She's strong?!
+Dialogue: 0,0:07:49.69,0:07:51.07,DefaultItalics,Yulishia,0000,0000,0000,,I can't keep this up!
+Dialogue: 0,0:08:07.62,0:08:09.36,Default,Yulishia,0000,0000,0000,,When you said "hand over the child",
+Dialogue: 0,0:08:09.36,0:08:11.17,Default,Yulishia,0000,0000,0000,,did you mean the child dragon?
+Dialogue: 0,0:08:13.91,0:08:15.36,Default,Yulishia,0000,0000,0000,,Or Akuri?
+Dialogue: 0,0:08:16.79,0:08:20.80,Default,Solflare,0000,0000,0000,,Knowing won't do you any good once you're dead.
+Dialogue: 0,0:08:20.80,0:08:23.42,DefaultItalics,Yulishia,0000,0000,0000,,Not even going to let me buy time, huh?
+Dialogue: 0,0:08:26.56,0:08:27.52,DefaultItalics,Yulishia,0000,0000,0000,,Oh no!
+Dialogue: 0,0:09:02.72,0:09:05.57,Default,Woman,0000,0000,0000,,Oh my, was there a landslide somewhere?
+Dialogue: 0,0:09:06.65,0:09:07.92,Default,Woman,0000,0000,0000,,What do you think, Father?
+Dialogue: 0,0:09:07.92,0:09:10.11,Default,OldMan,0000,0000,0000,,It's an omen of great upheaval.
+Dialogue: 0,0:09:10.11,0:09:11.32,Default,Woman,0000,0000,0000,,Of course.
+Dialogue: 0,0:09:14.45,0:09:18.20,DefaultItalics,Yulishia,0000,0000,0000,,The magic crystals Kurt makes are impressive.
+Dialogue: 0,0:09:19.44,0:09:21.45,Default,Yulishia,0000,0000,0000,,Anyway, this is the end.
+Dialogue: 0,0:09:27.75,0:09:29.33,Default,Yulishia,0000,0000,0000,,Wha?! You?!
+Dialogue: 0,0:09:34.66,0:09:35.83,DefaultItalics,Yulishia,0000,0000,0000,,Horns?
+Dialogue: 0,0:09:36.16,0:09:37.16,DefaultItalics,Yulishia,0000,0000,0000,,No way!
+Dialogue: 0,0:09:37.86,0:09:38.87,DefaultItalics,Yulishia,0000,0000,0000,,A demon?
+Dialogue: 0,0:09:39.24,0:09:43.47,DefaultItalics,Yulishia,0000,0000,0000,,With their overwhelming magical power and \Nphysical abilities, they're mankind's natural enemy.
+Dialogue: 0,0:09:44.09,0:09:45.49,DefaultItalics,Yulishia,0000,0000,0000,,But why is there one here?
+Dialogue: 0,0:09:46.21,0:09:47.53,DefaultItalics,Yulishia,0000,0000,0000,,In the last century,
+Dialogue: 0,0:09:47.53,0:09:51.10,DefaultItalics,Yulishia,0000,0000,0000,,a demon has never shown itself before a human.
+Dialogue: 0,0:09:52.56,0:09:54.48,Default,Solflare,0000,0000,0000,,A wound this deep
+Dialogue: 0,0:09:54.48,0:09:55.85,Default,Solflare,0000,0000,0000,,was unexpected.
+Dialogue: 0,0:09:55.85,0:09:58.46,Default,Solflare,0000,0000,0000,,You dispelled my transformation spell, too.
+Dialogue: 0,0:09:58.46,0:10:01.28,Default,Solflare,0000,0000,0000,,No wonder you were able to beat a demon lord.
+Dialogue: 0,0:10:02.33,0:10:06.87,DefaultItalics,Yulishia,0000,0000,0000,,This woman knows that we \Ndefeated a demon lord?
+Dialogue: 0,0:10:07.27,0:10:10.44,DefaultItalics,Yulishia,0000,0000,0000,,That means she's been watching us \Nsince before the city was attacked!
+Dialogue: 0,0:10:10.44,0:10:13.17,DefaultItalics,Yulishia,0000,0000,0000,,That dragon definitely isn't \Nthe child she was referring to!
+Dialogue: 0,0:10:14.45,0:10:17.09,DefaultItalics,Yulishia,0000,0000,0000,,Could she be after Kurt?
+Dialogue: 0,0:10:17.09,0:10:18.22,DefaultItalics,Yulishia,0000,0000,0000,,Damn it.
+Dialogue: 0,0:10:18.22,0:10:21.30,DefaultItalics,Yulishia,0000,0000,0000,,I've used everything I could use as a weapon.
+Dialogue: 0,0:10:22.19,0:10:25.88,DefaultItalics,Yulishia,0000,0000,0000,,Please, Kurt, hurry back to the frontier town.
+Dialogue: 0,0:10:25.88,0:10:27.85,DefaultItalics,Yulishia,0000,0000,0000,,It's just a short flight with the dragon, right?
+Dialogue: 0,0:10:28.27,0:10:31.10,DefaultItalics,Yulishia,0000,0000,0000,,Sakura, Lise, and everyone else are there, too.
+Dialogue: 0,0:10:31.54,0:10:33.73,DefaultItalics,Yulishia,0000,0000,0000,,Eventually the other members \Nof Phantom will notice.
+Dialogue: 0,0:10:34.75,0:10:37.19,DefaultItalics,Yulishia,0000,0000,0000,,Sorry, but I'm...
+Dialogue: 0,0:10:39.92,0:10:43.58,Default,Kurt,0000,0000,0000,,Yulishia!
+Dialogue: 0,0:10:43.86,0:10:44.58,Default,Yulishia,0000,0000,0000,,What?!
+Dialogue: 0,0:10:45.54,0:10:49.50,Default,Yulishia,0000,0000,0000,,Why?!
+Dialogue: 0,0:10:51.46,0:10:53.79,DefaultItalics,Yulishia,0000,0000,0000,,Is he planning to fight with the dragon?!
+Dialogue: 0,0:10:53.79,0:10:56.62,DefaultItalics,Yulishia,0000,0000,0000,,It's true that dragons have \Ntremendous combat strength,
+Dialogue: 0,0:10:56.62,0:10:59.51,DefaultItalics,Yulishia,0000,0000,0000,,but Kurt, your combat abilities are...
+Dialogue: 0,0:11:04.32,0:11:05.89,Default,Yulishia,0000,0000,0000,,See what I mean!
+Dialogue: 0,0:11:06.31,0:11:08.64,Default,Yulishia,0000,0000,0000,,You idiot! Why did you come back?!
+Dialogue: 0,0:11:08.64,0:11:11.60,Default,Kurt,0000,0000,0000,,Why? To escape!
+Dialogue: 0,0:11:15.72,0:11:16.99,Default,Yulishia,0000,0000,0000,,What's this sound?
+Dialogue: 0,0:11:21.15,0:11:22.91,Default,Yulishia,0000,0000,0000,,Pigs?!
+Dialogue: 0,0:11:23.51,0:11:24.74,Default,Kurt,0000,0000,0000,,Yulishia?
+Dialogue: 0,0:11:28.88,0:11:30.06,Default,Yulishia,0000,0000,0000,,Where's Akuri?
+Dialogue: 0,0:11:30.06,0:11:32.33,Default,Kurt,0000,0000,0000,,She's waiting for us somewhere safe!
+Dialogue: 0,0:11:32.33,0:11:34.77,Default,Yulishia,0000,0000,0000,,Kurt, in your village, is it common \Nfor people to pick fights
+Dialogue: 0,0:11:34.77,0:11:37.79,Default,Yulishia,0000,0000,0000,,while riding a dragon with someone \Nwho well outclasses them?
+Dialogue: 0,0:11:37.79,0:11:39.63,Default,Kurt,0000,0000,0000,,Of course it isn't!
+Dialogue: 0,0:11:39.63,0:11:42.34,Default,Kurt,0000,0000,0000,,It's my first time doing \Nsomething this reckless!
+Dialogue: 0,0:11:43.29,0:11:47.71,Default,Kurt,0000,0000,0000,,Though it's not just common for a man \Nto do something reckless to protect
+Dialogue: 0,0:11:47.71,0:11:49.52,Default,Kurt,0000,0000,0000,,a woman precious to him!
+Dialogue: 0,0:11:49.85,0:11:51.73,Default,Kurt,0000,0000,0000,,It's the obvious course of action!
+Dialogue: 0,0:11:53.76,0:11:55.15,DefaultItalics,Yulishia,0000,0000,0000,,I know.
+Dialogue: 0,0:11:55.15,0:11:58.44,DefaultItalics,Yulishia,0000,0000,0000,,When Kurt says I'm precious to him,
+Dialogue: 0,0:11:58.44,0:12:02.04,DefaultItalics,Yulishia,0000,0000,0000,,he just means that I'm a \Nprecious friend or ally.
+Dialogue: 0,0:12:06.29,0:12:07.58,DefaultItalics,Yulishia,0000,0000,0000,,I know that.
+Dialogue: 0,0:12:08.07,0:12:11.20,DefaultItalics,Yulishia,0000,0000,0000,,So why does that make me both happy and sad?
+Dialogue: 0,0:12:11.20,0:12:14.29,DefaultItalics,Yulishia,0000,0000,0000,,Why do I constantly mind \Nevery little thing Lise does?
+Dialogue: 0,0:12:14.29,0:12:16.04,DefaultItalics,Yulishia,0000,0000,0000,,Why does my chest ache every time?
+Dialogue: 0,0:12:16.68,0:12:19.22,DefaultItalics,Yulishia,0000,0000,0000,,I just have to admit it already.
+Dialogue: 0,0:12:19.22,0:12:24.59,DefaultItalics,Yulishia,0000,0000,0000,,I've fallen hopelessly in love with Kurt!
+Dialogue: 0,0:12:25.51,0:12:26.24,Default,Kurt,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:44.90,0:12:47.16,Default,Yulishia,0000,0000,0000,,Kurt, I'm borrowing your dagger.
+Dialogue: 0,0:12:47.67,0:12:49.46,Default,Yulishia,0000,0000,0000,,Don't move from here, no matter what.
+Dialogue: 0,0:12:49.46,0:12:50.61,Default,Kurt,0000,0000,0000,,Yulishia.
+Dialogue: 0,0:12:50.61,0:12:51.70,Default,Yulishia,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:12:51.70,0:12:53.12,Default,Yulishia,0000,0000,0000,,I'm not going to die.
+Dialogue: 0,0:12:56.00,0:12:57.76,DefaultItalics,Yulishia,0000,0000,0000,,Thank you, Kurt.
+Dialogue: 0,0:12:58.20,0:13:00.89,DefaultItalics,Yulishia,0000,0000,0000,,I had given up on surviving,
+Dialogue: 0,0:13:01.29,0:13:03.97,DefaultItalics,Yulishia,0000,0000,0000,,but you never gave up on keeping me alive.
+Dialogue: 0,0:13:04.33,0:13:06.26,DefaultItalics,Yulishia,0000,0000,0000,,So I won't give up anymore either.
+Dialogue: 0,0:13:15.02,0:13:18.50,DefaultItalics,Yulishia,0000,0000,0000,,I'll cut a way through those \Nflames with this blade!
+Dialogue: 0,0:13:25.40,0:13:26.64,DefaultItalics,Yulishia,0000,0000,0000,,Magic Slashing...
+Dialogue: 0,0:13:26.95,0:13:28.79,DefaultItalics,Yulishia,0000,0000,0000,,The secret art of cutting \Nthrough your opponent's spell
+Dialogue: 0,0:13:28.79,0:13:30.20,DefaultItalics,Yulishia,0000,0000,0000,,to negate it.
+Dialogue: 0,0:13:30.44,0:13:32.81,DefaultItalics,Yulishia,0000,0000,0000,,I've never succeeded in doing it before...
+Dialogue: 0,0:13:32.81,0:13:34.08,DefaultItalics,Yulishia,0000,0000,0000,,but I have no choice now!
+Dialogue: 0,0:13:39.69,0:13:40.65,DefaultItalics,Yulishia,0000,0000,0000,,It didn't work?!
+Dialogue: 0,0:13:42.70,0:13:44.30,Default,Akuri,0000,0000,0000,,Yuli-mama.
+Dialogue: 0,0:13:48.01,0:13:49.01,Default,Yulishia,0000,0000,0000,,Akuri?!
+Dialogue: 0,0:13:49.01,0:13:50.03,Default,Akuri,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:10.40,0:14:12.55,Default,Yulishia,0000,0000,0000,,What was that just now?
+Dialogue: 0,0:14:13.46,0:14:15.83,DefaultItalics,Yulishia,0000,0000,0000,,Did she scatter the spell herself?
+Dialogue: 0,0:14:16.40,0:14:17.35,DefaultItalics,Yulishia,0000,0000,0000,,Why?
+Dialogue: 0,0:14:18.16,0:14:20.47,DefaultItalics,Yulishia,0000,0000,0000,,There wasn't any reason to stop the attack.
+Dialogue: 0,0:14:21.13,0:14:23.36,DefaultItalics,Yulishia,0000,0000,0000,,Was it because of Akuri?
+Dialogue: 0,0:14:25.26,0:14:27.22,Default,Yulishia,0000,0000,0000,,So the child you asked for...
+Dialogue: 0,0:14:30.14,0:14:31.45,Default,Yulishia,0000,0000,0000,,Ah, wait!
+Dialogue: 0,0:14:31.45,0:14:32.39,Default,Kurt,0000,0000,0000,,Yulishia!
+Dialogue: 0,0:14:32.39,0:14:33.10,Default,Akuri,0000,0000,0000,,Yuli-mama.
+Dialogue: 0,0:14:33.10,0:14:34.85,Default,Kurt,0000,0000,0000,,Please wait!
+Dialogue: 0,0:14:33.33,0:14:35.06,DefaultTop,Yulishia,0000,0000,0000,,Wait.
+Dialogue: 0,0:14:34.85,0:14:36.67,Default,Kurt,0000,0000,0000,,Let me give you medicine while you're awake!
+Dialogue: 0,0:14:46.71,0:14:48.24,Default,Yulishia,0000,0000,0000,,Thanks, Kurt.
+Dialogue: 0,0:14:48.81,0:14:51.70,Default,Kurt,0000,0000,0000,,Yulishia, is there any pain remaining?
+Dialogue: 0,0:14:51.70,0:14:53.30,Default,Kurt,0000,0000,0000,,Do you feel ill?
+Dialogue: 0,0:14:53.30,0:14:54.67,Default,Kurt,0000,0000,0000,,Yulishia?
+Dialogue: 0,0:14:54.67,0:14:57.33,DefaultItalics,Yulishia,0000,0000,0000,,I'll indulge just a little.
+Dialogue: 0,0:14:57.33,0:14:59.66,Default,Akuri,0000,0000,0000,,Yuli-mama, are you okay?
+Dialogue: 0,0:15:00.52,0:15:02.92,Default,Yulishia,0000,0000,0000,,I'm all right, Akuri.
+Dialogue: 0,0:15:04.75,0:15:05.59,Default,Yulishia,0000,0000,0000,,Akuri!
+Dialogue: 0,0:15:05.59,0:15:08.39,Default,Yulishia,0000,0000,0000,,W-Why did Akuri fall down from above me?
+Dialogue: 0,0:15:08.39,0:15:10.84,Default,Kurt,0000,0000,0000,,She didn't fall or fly,
+Dialogue: 0,0:15:11.22,0:15:13.15,Default,Kurt,0000,0000,0000,,she just suddenly appeared there.
+Dialogue: 0,0:15:13.15,0:15:15.90,Default,Kurt,0000,0000,0000,,It was like she used \Na teleportation crystal.
+Dialogue: 0,0:15:16.72,0:15:18.09,Default,Yulishia,0000,0000,0000,,A teleportation spell?
+Dialogue: 0,0:15:16.93,0:15:18.98,black on white,Screen,0000,0000,0000,,{\fad(1,200)\pos(422,47)\fs15\c&H63FFEC&\3c&H45C36D&\bord2}Royal Capital
+Dialogue: 0,0:15:18.57,0:15:21.51,DefaultItalics,Yulishia,0000,0000,0000,,Many mages have been researching \Nin hopes of creating that,
+Dialogue: 0,0:15:19.15,0:15:24.23,black on white,Screen,0000,0000,0000,,{\fad(200,1)\fs15\c&HFBEFF1&\3c&HCB7D71&\bord2\pos(202,40)}Samaela
+Dialogue: 0,0:15:21.51,0:15:23.64,DefaultItalics,Yulishia,0000,0000,0000,,but I've heard their work \Nstill remains incomplete.
+Dialogue: 0,0:15:24.51,0:15:26.50,DefaultItalics,Yulishia,0000,0000,0000,,Anyone who possesses a teleportation crystal
+Dialogue: 0,0:15:26.50,0:15:30.24,DefaultItalics,Yulishia,0000,0000,0000,,can use it to transfer between places where \Nteleportation stones have been established,
+Dialogue: 0,0:15:30.24,0:15:32.98,DefaultItalics,Yulishia,0000,0000,0000,,but she teleported without \Nany teleportation stones?
+Dialogue: 0,0:15:34.14,0:15:37.95,Default,Yulishia,0000,0000,0000,,Akuri, could you do your "Fwoosh" once again?
+Dialogue: 0,0:15:38.86,0:15:43.42,Default,Akuri,0000,0000,0000,,Hmm, I can't.
+Dialogue: 0,0:15:43.42,0:15:44.12,Default,Yulishia,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:44.12,0:15:45.18,Default,Yulishia,0000,0000,0000,,Why not?
+Dialogue: 0,0:15:45.18,0:15:47.01,Default,Yulishia,0000,0000,0000,,You were far away right?
+Dialogue: 0,0:15:47.01,0:15:50.22,Default,Yulishia,0000,0000,0000,,Then you went fwoosh and popped \Nabove my head, didn't you?
+Dialogue: 0,0:15:50.22,0:15:52.26,Default,Akuri,0000,0000,0000,,Yeah! Fwoosh, then pop!
+Dialogue: 0,0:15:53.27,0:15:55.93,Default,Yulishi,0000,0000,0000,,I know I'm the one who \Nasked, but I don't get it.
+Dialogue: 0,0:15:57.76,0:15:59.31,Default,Yulishi,0000,0000,0000,,What's the matter, Kurt?
+Dialogue: 0,0:15:59.31,0:16:01.81,Default,Kurt,0000,0000,0000,,Oh, the person from earlier.
+Dialogue: 0,0:16:01.81,0:16:04.95,Default,Yulishia,0000,0000,0000,,Yeah, I hope she just goes away, but...
+Dialogue: 0,0:16:05.75,0:16:07.32,Default,Kurt,0000,0000,0000,,Ah, the pigs!
+Dialogue: 0,0:16:07.80,0:16:10.16,Default,Yulishia,0000,0000,0000,,Oh no! We need to herd them all back!
+Dialogue: 0,0:16:10.16,0:16:11.84,Default,Kurt,0000,0000,0000,,I'll heal them right away!
+Dialogue: 0,0:16:11.84,0:16:13.66,Default,Akuri,0000,0000,0000,,I'll help, too!
+Dialogue: 0,0:16:15.79,0:16:17.93,Default,Woman,0000,0000,0000,,My, how incredible!
+Dialogue: 0,0:16:17.93,0:16:21.00,Default,Woman,0000,0000,0000,,Our pigs are looking so much happier now!
+Dialogue: 0,0:16:21.00,0:16:22.74,Default,Woman,0000,0000,0000,,Thank you so much!
+Dialogue: 0,0:16:23.58,0:16:25.21,Default,Woman,0000,0000,0000,,By the way, where's your husband?
+Dialogue: 0,0:16:25.61,0:16:26.38,Default,Yulishia,0000,0000,0000,,Husba—
+Dialogue: 0,0:16:26.38,0:16:30.05,Default,Yulishia,0000,0000,0000,,Oh, uhh, one of the neighboring \Nfarms helped him out before,
+Dialogue: 0,0:16:30.05,0:16:31.80,Default,Yulishia,0000,0000,0000,,so he's off giving them his regards.
+Dialogue: 0,0:16:36.85,0:16:37.39,Default,Kurt,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:37.71,0:16:38.79,Default,Kurt,0000,0000,0000,,Is there something wrong?
+Dialogue: 0,0:16:41.09,0:16:42.07,Default,Kurt,0000,0000,0000,,No way.
+Dialogue: 0,0:16:43.15,0:16:45.35,Default,Kurt,0000,0000,0000,,Please. Take me there.
+Dialogue: 0,0:16:47.66,0:16:48.58,Default,Yulishia,0000,0000,0000,,Phew.
+Dialogue: 0,0:16:48.58,0:16:50.86,Default,Akuri,0000,0000,0000,,Are you tired, Yuli-mama?
+Dialogue: 0,0:16:50.86,0:16:51.83,Default,Yulishia,0000,0000,0000,,Huh?
+Dialogue: 0,0:16:52.67,0:16:55.05,Default,Yulishia,0000,0000,0000,,I'm just glad both you and Kurt are safe.
+Dialogue: 0,0:16:55.95,0:16:58.07,Default,Akuri,0000,0000,0000,,Me and Papa are both doing well!
+Dialogue: 0,0:16:58.52,0:16:59.98,Default,Yulishia,0000,0000,0000,,Oh yeah, Akuri,
+Dialogue: 0,0:16:59.98,0:17:02.16,Default,Yulishia,0000,0000,0000,,did you pop that fireball earlier?
+Dialogue: 0,0:17:02.16,0:17:03.41,Default,Akuri,0000,0000,0000,,Fireball?
+Dialogue: 0,0:17:03.41,0:17:05.58,Default,Akuri,0000,0000,0000,,No, I didn't.
+Dialogue: 0,0:17:05.58,0:17:06.96,DefaultItalics,Yulishia,0000,0000,0000,,I see.
+Dialogue: 0,0:17:06.96,0:17:10.82,DefaultItalics,Yulishia,0000,0000,0000,,Then that has to mean the demon \Ncanceled the spell herself.
+Dialogue: 0,0:17:11.45,0:17:14.57,DefaultItalics,Yulishia,0000,0000,0000,,I do recall her going pale when \Nshe was looking at us back then.
+Dialogue: 0,0:17:15.59,0:17:17.32,DefaultItalics,Yulishia,0000,0000,0000,,I can only imagine she was \Ntrying to avoid hitting Akuri
+Dialogue: 0,0:17:17.32,0:17:19.58,DefaultItalics,Yulishia,0000,0000,0000,,with the spell when she suddenly appeared.
+Dialogue: 0,0:17:21.04,0:17:22.13,DefaultItalics,Yulishia,0000,0000,0000,,I'm not sure.
+Dialogue: 0,0:17:22.51,0:17:24.20,DefaultItalics,Yulishia,0000,0000,0000,,I need more information.
+Dialogue: 0,0:17:25.56,0:17:27.32,DefaultItalics,Yulishia,0000,0000,0000,,I need to know more about Akuri,
+Dialogue: 0,0:17:27.32,0:17:29.63,DefaultItalics,Yulishia,0000,0000,0000,,and if she can really use teleportation magic.
+Dialogue: 0,0:17:30.77,0:17:32.31,DefaultItalics,Yulishia,0000,0000,0000,,I guess it can wait until later.
+Dialogue: 0,0:17:32.31,0:17:33.39,DefaultItalics,Yulishia,0000,0000,0000,,After all,
+Dialogue: 0,0:17:33.39,0:17:35.43,DefaultItalics,Yulishia,0000,0000,0000,,I'm still alive.
+Dialogue: 0,0:17:36.23,0:17:38.20,Default,Kurt,0000,0000,0000,,Yulishia!
+Dialogue: 0,0:17:38.20,0:17:38.99,Default,Yulishia,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:42.34,0:17:44.14,Default,Yulishia,0000,0000,0000,,What? Kurt?
+Dialogue: 0,0:17:44.14,0:17:46.41,Default,Yulishia,0000,0000,0000,,I thought you had gone to set the dragon free?
+Dialogue: 0,0:17:57.74,0:17:59.84,Default,Yulishia,0000,0000,0000,,Kurt, that's...
+Dialogue: 0,0:18:01.14,0:18:02.57,Default,Kurt,0000,0000,0000,,You see...
+Dialogue: 0,0:18:16.87,0:18:18.31,Default,Kurt,0000,0000,0000,,What do I do?
+Dialogue: 0,0:18:18.31,0:18:20.06,Default,Kurt,0000,0000,0000,,It looks like she's still alive.
+Dialogue: 0,0:18:20.06,0:18:21.46,Default,Kurt,0000,0000,0000,,Will she wake up?
+Dialogue: 0,0:18:21.46,0:18:22.41,Default,Kurt,0000,0000,0000,,Will we be okay?
+Dialogue: 0,0:18:25.86,0:18:27.13,Default,Kurt,0000,0000,0000,,Find your courage!
+Dialogue: 0,0:18:27.13,0:18:28.26,Default,Kurt,0000,0000,0000,,This is pathetic!
+Dialogue: 0,0:18:33.85,0:18:35.74,Default,Solflare,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:18:35.74,0:18:38.01,Default,Kurt,0000,0000,0000,,I'm making medicine for you.
+Dialogue: 0,0:18:38.01,0:18:39.33,Default,Solflare,0000,0000,0000,,Fool.
+Dialogue: 0,0:18:39.80,0:18:41.38,Default,Solflare,0000,0000,0000,,Showing your enemies mercy
+Dialogue: 0,0:18:41.38,0:18:42.97,Default,Solflare,0000,0000,0000,,will lead to death.
+Dialogue: 0,0:18:42.97,0:18:44.59,Default,Kurt,0000,0000,0000,,I believe both Akuri and Yulishia
+Dialogue: 0,0:18:44.59,0:18:47.00,Default,Kurt,0000,0000,0000,,would have died
+Dialogue: 0,0:18:47.00,0:18:49.27,Default,Kurt,0000,0000,0000,,if you hit them with your spell.
+Dialogue: 0,0:18:50.42,0:18:53.01,Default,Kurt,0000,0000,0000,,But you dismissed it.
+Dialogue: 0,0:18:53.54,0:18:57.07,Default,Kurt,0000,0000,0000,,That's reason enough for me to save you.
+Dialogue: 0,0:19:08.31,0:19:10.42,Default,Kurt,0000,0000,0000,,You'll die if you don't swallow it.
+Dialogue: 0,0:19:29.28,0:19:30.49,Default,Kurt,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:19:30.49,0:19:32.51,Default,Kurt,0000,0000,0000,,I'm a weak coward,
+Dialogue: 0,0:19:32.51,0:19:35.42,Default,Kurt,0000,0000,0000,,so I mixed an anesthetic into your medicine.
+Dialogue: 0,0:19:35.42,0:19:37.80,Default,Kurt,0000,0000,0000,,I believe you'll be asleep \Nfor around three days.
+Dialogue: 0,0:19:43.30,0:19:46.88,Default,Kurt,0000,0000,0000,,It's only natural for a dragon \Nhunter to attack dragons,
+Dialogue: 0,0:19:46.88,0:19:48.15,Default,Kurt,0000,0000,0000,,but that doesn't give you any reason
+Dialogue: 0,0:19:48.15,0:19:50.58,Default,Kurt,0000,0000,0000,,to attack a dragon attached to a human,
+Dialogue: 0,0:19:50.58,0:19:53.54,Default,Kurt,0000,0000,0000,,and it's especially wrong \Nto go hurting another human!
+Dialogue: 0,0:19:56.78,0:19:58.76,DefaultItalics,Kurt,0000,0000,0000,,I wonder if she understands?
+Dialogue: 0,0:19:59.27,0:20:00.49,DefaultItalics,Kurt,0000,0000,0000,,I know.
+Dialogue: 0,0:20:00.86,0:20:04.46,DefaultItalics,Kurt,0000,0000,0000,,It's not going to be the same as \Nit was with that other horned girl.
+Dialogue: 0,0:20:05.92,0:20:08.22,Default,Kurt,0000,0000,0000,,You're different from Hildegard, after all.
+Dialogue: 0,0:20:17.48,0:20:19.35,Default,Kurt,0000,0000,0000,,...and that's what happened.
+Dialogue: 0,0:20:19.84,0:20:22.87,Default,Yulishia,0000,0000,0000,,I thought I recalled poison \Ndidn't work on demons?
+Dialogue: 0,0:20:35.98,0:20:40.88,Default,Yulishia,0000,0000,0000,,Ahh, I feel like it's been a week \Nsince we were last back home.
+Dialogue: 0,0:20:41.29,0:20:44.45,Default,Kurt,0000,0000,0000,,Big Sis Sina and the others are \Nare probably worried about you,
+Dialogue: 0,0:20:44.45,0:20:46.12,Default,Kurt,0000,0000,0000,,so make sure you apologize to them.
+Dialogue: 0,0:20:46.12,0:20:47.48,Default,Akuri,0000,0000,0000,,Okay!
+Dialogue: 0,0:20:48.08,0:20:49.90,Default,Sina,0000,0000,0000,,Akuri!
+Dialogue: 0,0:20:50.56,0:20:52.01,Default,Akuri,0000,0000,0000,,Si-sis!
+Dialogue: 0,0:20:52.01,0:20:53.66,Default,Sina,0000,0000,0000,,Akuri, you mean meanie!
+Dialogue: 0,0:20:53.66,0:20:56.79,Default,Sina,0000,0000,0000,,You suddenly disappeared and left \Nus incredibly worried about you!
+Dialogue: 0,0:20:56.79,0:20:58.64,Default,Lise,0000,0000,0000,,That's right, Akuri!
+Dialogue: 0,0:20:58.64,0:21:01.31,Default,Akuri,0000,0000,0000,,Si-sis, Lise-mama, I'm sorry.
+Dialogue: 0,0:21:01.31,0:21:03.93,DefaultItalics,Yulishia,0000,0000,0000,,Lise and Akuri were forbidden from contact,
+Dialogue: 0,0:21:03.93,0:21:05.28,DefaultItalics,Yulishia,0000,0000,0000,,but today's an exception.
+Dialogue: 0,0:21:05.75,0:21:07.23,DefaultTop,Lise,0000,0000,0000,,Were you a good girl?
+Dialogue: 0,0:21:06.23,0:21:08.99,DefaultItalics,Yulishia,0000,0000,0000,,Akuri did save my life, after all.
+Dialogue: 0,0:21:07.23,0:21:07.87,DefaultTop,Akuri,0000,0000,0000,,Yeah!
+Dialogue: 0,0:21:07.87,0:21:09.47,DefaultTop,Sina,0000,0000,0000,,Are you hungry?
+Dialogue: 0,0:21:12.88,0:21:15.16,Default,Akuri,0000,0000,0000,,I'm hungry!
+Dialogue: 0,0:21:19.36,0:21:22.09,Default,Lise,0000,0000,0000,,Let's have a big meal today!
+Dialogue: 0,0:21:28.51,0:21:29.86,Default,Akuri,0000,0000,0000,,Yay!
+Dialogue: 0,0:21:33.98,0:21:37.64,Default,Rikuto,0000,0000,0000,,Welcome back, Yulishia, Kurt.
+Dialogue: 0,0:21:38.30,0:21:39.23,Default,Yulishia,0000,0000,0000,,Who is he?
+Dialogue: 0,0:21:52.58,0:21:55.27,Default,Lise,0000,0000,0000,,Oh, Sir Kurt, Yuli.
+Dialogue: 0,0:21:55.27,0:21:58.07,Default,Lise,0000,0000,0000,,Our atelier meister has arrived!
+Dialogue: 0,0:21:59.09,0:21:59.89,Default,Yulishi,0000,0000,0000,,Huh?
+Dialogue: 0,0:22:00.29,0:22:01.32,Default,Kurt,0000,0000,0000,,Huh?!
+
+ 
